@@ -1,0 +1,13 @@
+,value
+crossover_theta,0.55
+dry_0.25_litter_lost_allS,0.19
+dry_0.25_litter_lost_allY,0.01
+wet_0.80_litter_lost_allS,2.22
+wet_0.80_litter_lost_allY,4.44
+dry_0.25_co2_allS,1.52
+dry_0.25_co2_allY,0.9
+wet_0.80_co2_allS,3.35
+wet_0.80_co2_allY,4.35
+max_abs_effect_no_traits,0.0
+dry_effect_range_pm25pct,"(-0.43, -0.15)"
+wet_effect_range_pm25pct,"(0.85, 4.09)"
