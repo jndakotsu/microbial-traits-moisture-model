@@ -1,6 +1,6 @@
 # Microbial traits and moisture: a small two-group decomposition model
 
-A deliberately small, conceptual model that asks one question: **if two soils start with the same total microbial biomass but a different mix of microbial strategies, does decomposition differ, and does the answer depend on soil moisture?**
+A small conceptual model that asks one question: **if two soils start with the same total microbial biomass but a different mix of microbial strategies, does decomposition differ, and does the answer depend on soil moisture?**
 
 It is an exercise in turning a biological question into equations, solving them numerically, checking the model against basic conservation rules, and testing how much the conclusions depend on assumptions. It is **not** fitted to data and makes no claims about any real soil.
 
