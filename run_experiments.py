@@ -54,6 +54,17 @@ for a in axes:
 axes[0].legend(title="Initial community", frameon=False, fontsize=8)
 fig.tight_layout(); fig.savefig("figures/fig2_moisture_gradient.png", dpi=170); plt.close(fig)
 
+
+# ---- Single-panel version of Fig 2 (used as a thumbnail on the portfolio site) ------------
+fig, ax = plt.subplots(figsize=(7, 4.2))
+for f in FRACS:
+    sub = df[df.frac_Y == f]
+    ax.plot(sub.theta, sub.litter_lost, color=COL[f], lw=2.2, label=f"{int(f*100)}% Y")
+ax.set_xlabel("Relative saturation (moisture)")
+ax.set_ylabel("Litter C decomposed by day 90 (mg C g$^{-1}$)")
+ax.legend(title="Initial community", frameon=False, fontsize=8, loc="upper left")
+fig.tight_layout(); fig.savefig("figures/fig2b_litter_vs_moisture.png", dpi=170); plt.close(fig)
+
 # ---- Fig 3: heatmap of litter decomposed, with the crossover ------------------
 fine = np.linspace(0, 1, 21)
 Z = np.array([[summarize(th, f, P)["litter_lost"] for th in THETAS] for f in fine])
